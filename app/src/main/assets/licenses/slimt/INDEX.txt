@@ -1,0 +1,20 @@
+Original native third-party license notices copied verbatim from the pinned slimt source tree.
+Includes slimt license and COPYRIGHT, bundled ruy, cpuinfo, clog, SentencePiece and
+its third-party dependency licenses, plus unused/test-only notices when present.
+These source records are not a claim that every optional component is linked into the APK.
+
+Original source SHA-256 records:
+3rd-party/ruy/LICENSE: 3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5
+3rd-party/ruy/third_party/cpuinfo/deps/clog/LICENSE: 8c29231fd0034d4b1caaae8c0a63bce71f95cd8c4b0494c8588930b75c3d2155
+3rd-party/ruy/third_party/cpuinfo/LICENSE: 8477bdd6a4d9f5178e5dfda1e32239c7b09c9d6da3804ae3e5c1a80210c0dd21
+3rd-party/ruy/third_party/googletest/googlemock/LICENSE: 46c35a3c9ac8ef63c16ca69b5cf0166df9fcdb789e318175c92a219de517b8e7
+3rd-party/ruy/third_party/googletest/googlemock/scripts/generator/LICENSE: e438ef741bf3660b5c54f4452d7c0b387c8557207cc3e9cda499e461a94df2b2
+3rd-party/ruy/third_party/googletest/googletest/LICENSE: 46c35a3c9ac8ef63c16ca69b5cf0166df9fcdb789e318175c92a219de517b8e7
+3rd-party/ruy/third_party/googletest/LICENSE: 46c35a3c9ac8ef63c16ca69b5cf0166df9fcdb789e318175c92a219de517b8e7
+3rd-party/sentencepiece/LICENSE: 3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5
+3rd-party/sentencepiece/third_party/absl/LICENSE: 7871ddb0d7635157a82afc21720d795660a024c59652b7a5b1ed812355320fdc
+3rd-party/sentencepiece/third_party/darts_clone/LICENSE: ed8437dc7358a40ef10afd3635ac1cd43c88fbaaaf6cd27c414f8ada5d68f447
+3rd-party/sentencepiece/third_party/esaxx/LICENSE: c32d2b3a60ed4b71616dd544f0865e171631ce26d3a3855c43428e61cbf89d67
+3rd-party/sentencepiece/third_party/protobuf-lite/LICENSE: f4df8b2457697851385d9ebb93267832c1dfa24e0e61881952f6b0c452663dc9
+COPYRIGHT: d7700c18eaf010c5085e187351113e9dec48223e7434cd790db51a0b3b1637af
+LICENSE: 189b1af95d661151e054cea10c91b3d754e4de4d3fecfb074c1fb29476f7167b

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_about">О CalcYou Lite</string>
+    <string name="lite_description">Научный калькулятор, история вычислений и конвертер валют. В этой облегчённой версии нет ИИ-решателя, камеры и переводчика. После успешного обновления курсы доступны офлайн.</string>
+    <string name="lite_credit">Основано на Calculator M3 (Gergely Vagujhelyi и участники проекта). Форк поддерживает Darumen / dmlabs. Исходные авторские права и уведомления GPL сохранены в исходниках и APK.</string>
+</resources>
