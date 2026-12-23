@@ -1,22 +1,30 @@
-# CalcYou 0.1.0 Lite
-**Darumen / dmlabs**. Scientific calculator and currency converter based on Calculator M3
-by Gergely Vagujhelyi and contributors (upstream revision 2d99226bc5eda40c3a92eae8cd6f7c25ec30d6a7).
-This separate lightweight edition retains calculator, history, adaptive Material 3/Monet theme,
-new icon, motion effects, and currency conversion; AI scanning, translator, model downloads
-and OAuth are intentionally not included. Android 8.0 or later.
-The currency feature fetches a single daily USD-based table from [ExchangeRate-API](https://www.exchangerate-api.com).
-Amounts and pairs stay on device. After one successful fetch, the last validated table remains available offline.
+<div align="center">
+  <img src="icon.png" width="112" alt="CalcYou icon" />
+  <h1>CalcYou</h1>
+  <p><b>Расчёты без лишнего.</b></p>
+  <p>Лёгкий калькулятор и конвертер валют для Android<br>в стиле Material 3 Expressive.</p>
+  <a href="https://github.com/chiperdm/CalcYou/releases/download/v0.1.0/CalcYou-v0.1.0.apk"><img src="https://img.shields.io/badge/Download_APK-1.88_MB-C6B9FF?style=for-the-badge&logo=android&logoColor=1B1B24&labelColor=252333" alt="Скачать APK — 1,88 МБ" /></a>
+  <br><br>
+  <a href="https://github.com/chiperdm/CalcYou/releases/tag/v0.1.0">Версия 0.1.0 Lite</a> · Android 8.0+ · Darumen / dmlabs
+</div>
 
-## Build
-JDK 17, Android SDK 36, approved Gradle wrapper; set ANDROID_HOME or a local.properties
-sdk.dir according to your installation. Then run `gradlew.bat assembleRelease testReleaseUnitTest`
-(Unix: `./gradlew`). The resulting APK is minified/resource-shrunk and unsigned; sign using
-your own Android release certificate. Build does not require native compiler, NDK, or camera.
-Tests for the calculator, amounts, formatting, motion policy and rate repository are included.
-No private signing keys are included or required to build this source.
+## Один интерфейс. Всё для ежедневных расчётов.
 
-## License
-GNU GPL v3, see LICENSE and app/src/main/assets/COPYING.txt / NOTICE.txt.
-Original upstream copyrights and contributors are credited above; verbatim original third-party
-notices remain in assets/licenses. See original repository for upstream history:
-https://github.com/gergelyvagujhelyi/CalculatorM3.
+- **Калькулятор** — обычные и научные операции, точные вычисления и история.
+- **Валюты** — поиск валют, мгновенный пересчёт и обмен направления в одно касание.
+- **Оффлайн** — расчёты без сети, последние сохранённые курсы после первого обновления.
+- **Material 3 Expressive** — динамические цвета Monet, адаптивная иконка и мягкий пружинный отклик.
+- **Всего 1,88 МБ** — компактная версия без тяжёлого ИИ-модуля.
+
+## Скачать и установить
+
+**[CalcYou-v0.1.0.apk](https://github.com/chiperdm/CalcYou/releases/download/v0.1.0/CalcYou-v0.1.0.apk)**
+
+Открой APK на Android. Если система спросит разрешение на установку из браузера, подтверди его для этого браузера. Требуется Android 8.0 или новее. Для прежней тестовой debug-версии потребуется отдельная установка из-за другой подписи; предварительно сохрани нужные данные.
+
+## dmlabs
+
+Разработка и оформление: **Darumen**.  
+[Сайт](https://dmlabs.pages.dev) · [Telegram-канал](https://t.me/darumen_lab)
+
+<sub>CalcYou основан на Calculator M3. Лицензия: <a href="LICENSE">GNU GPL v3</a>. <a href="https://github.com/chiperdm/CalcYou/releases/download/v0.1.0/CalcYou-v0.1.0-source.zip">Соответствующие исходники и уведомления об авторских правах</a> доступны в релизе. Курсы предоставлены <a href="https://www.exchangerate-api.com/">ExchangeRate-API</a>.</sub>

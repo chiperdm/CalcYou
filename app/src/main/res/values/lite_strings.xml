@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="lite_about">About CalcYou Lite</string>
-    <string name="lite_description">Scientific calculator, calculation history and currency conversion. This lightweight edition does not include the AI solver, camera or translator. Exchange rates remain available offline after a successful update.</string>
-    <string name="lite_credit">Based on Calculator M3 by Gergely Vagujhelyi and contributors. Modified by Darumen / dmlabs. Original copyright and GPL notices are retained in the included source and APK assets.</string>
-</resources>
